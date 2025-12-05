@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pemutar Lagu Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="pemutar-container">
+        <audio id="audio-player" src="lagu-anda.mp3"></audio>
+
+        <h2 id="judul-lagu">Judul Lagu Anda</h2>
+        <p id="artis">Nama Artis</p>
+
+        <div class="kontrol">
+            <button id="prev-btn">⏮️ Sebelumnya</button>
+            <button id="play-pause-btn">▶️ Putar</button>
+            <button id="next-btn">⏭️ Selanjutnya</button>
+        </div>
+
+        <div class="progress-container">
+            <span id="current-time">0:00</span>
+            <input type="range" id="progress-bar" value="0" max="100">
+            <span id="duration">0:00</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
